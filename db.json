@@ -1,0 +1,49 @@
+{
+  "Data": [
+    {
+      "name": "Earrings",
+      "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2025/MARCH/26/yLnIKvU1_dbccdd6e70544e15bb519c8f4750252e.jpg",
+      "id": "1"
+    },
+    {
+      "name": "Necklace",
+      "image": "https://m.media-amazon.com/images/I/A1oS34pKwlL._AC_UY1100_.jpg",
+      "id": "2"
+    },
+    {
+      "name": "Bangles",
+      "image": "https://sparkleandglow.co.in/cdn/shop/files/21628_0.jpg?v=1765661453",
+      "id": "3"
+    },
+    {
+      "name": "Anklet",
+      "image": "https://khushbujewellers.com/cdn/shop/files/Red_Stone_Studded_Silver_Payal_Modern_Touch_with_Traditional_Elegance_2.png?v=1762849820&width=533",
+      "id": "4"
+    },
+    {
+      "name": "Ear Chains",
+      "image": "https://zuccii.com/cdn/shop/files/Grand_Bridal_Earchains_For_Earrings_-_Temple_Jewelry_Chempaswaralu.jpg?v=1741675711",
+      "id": "5"
+    },
+    {
+      "name": "Waist Belt",
+      "image": "https://cdn.shopify.com/s/files/1/0507/9865/7726/files/09-500x500_480x480.jpg?v=1657689073",
+      "id": "6"
+    },
+    {
+      "name": "Hair Pin",
+      "image": "https://blog.southindiajewels.com/wp-content/uploads/2024/11/Imitation-Jhumka-Drop-Pearl-Layered-Hair-Accessories-From-Sujatha-Gold-Covering.jpg",
+      "id": "7"
+    },
+    {
+      "name": " Nose Ring",
+      "image": "https://mortantra.com/cdn/shop/files/MNTH107M.jpg?v=1743151118&width=600",
+      "id": "8"
+    },
+    {
+      "name": " Choker",
+      "image": "https://bangarurani.com/cdn/shop/products/processed-5_4a791b12-d820-408b-9e78-3684449da33a.png?v=1701500051",
+      "id": "9"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Main Portal</title>
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: rgb(244, 225, 225);
+        }
+
+        .box {
+            text-align: center;
+            padding: 40px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        button {
+            width: 200px;
+            padding: 12px;
+            margin: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 6px;
+            background: #007bff;
+            color: white;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Select Portal</h2>
+    <button onclick="goAdmin()">Admin Portal</button><br>
+    <button onclick="goUser()">User Portal</button>
+</div>
+
+<script>
+    function goAdmin() {
+        window.location.href = "admin.html";
+    }
+
+    function goUser() {
+        window.location.href = "user.html";
+    }
+</script>
+
+</body>
+</html>
